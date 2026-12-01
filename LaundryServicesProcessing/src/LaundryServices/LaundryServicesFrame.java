@@ -13,7 +13,7 @@ public class LaundryServicesFrame extends javax.swing.JFrame {
     
     static class LaundryOrder {
     String transactionID;
-    String c    ustomerName;
+    String customerName;
     double weight;
     String status;
 

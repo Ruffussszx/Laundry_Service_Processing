@@ -138,14 +138,22 @@ public class LogIn extends javax.swing.JFrame {
     private void bloginActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bloginActionPerformed
         // TODO add your handling code here:
 
-        if (jtuser.getText().equals("")) {
+        String username = jtuser.getText();
+        String password = new String(jtpassword.getPassword());
+        
+        if(username.isEmpty()){
             JOptionPane.showMessageDialog(null, "Please Fill out username");
-        } else if (jtpassword.getText().equals("")) {
+        } else if (password.isEmpty()){
             JOptionPane.showMessageDialog(null, "Please Fill out password");
-        } else if (jtuser.getText().contains("admin") && jtpassword.getText().contains("12345678")) {
+        } else if (username.equals("admin")&& password.equals("12345678")){
             JOptionPane.showMessageDialog(null, "Login Successful");
-        } else {
-            JOptionPane.showMessageDialog(null, "Wrong username or password!", "Message", JOptionPane.ERROR_MESSAGE);
+            
+            LaundryServicesFrame laundry = new LaundryServicesFrame();
+            laundry.setVisible(true);
+            this.dispose();
+            
+        } else{
+           JOptionPane.showMessageDialog(null, "Wrong username or password","Login error", JOptionPane.ERROR_MESSAGE);
         }
     }//GEN-LAST:event_bloginActionPerformed
 
