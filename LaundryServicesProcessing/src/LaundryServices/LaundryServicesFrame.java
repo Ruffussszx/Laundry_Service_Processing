@@ -10,9 +10,10 @@ package LaundryServices;
  */
 public class LaundryServicesFrame extends javax.swing.JFrame {
     
+    
     static class LaundryOrder {
     String transactionID;
-    String customerName;
+    String c    ustomerName;
     double weight;
     String status;
 
@@ -32,7 +33,7 @@ public class LaundryServicesFrame extends javax.swing.JFrame {
     int rear = -1;
     int count = 0;
 
-    // Stores all orders for searching
+    
     LaundryOrder[] records = new LaundryOrder[100];
     int totalRecords = 0;
 
@@ -132,7 +133,7 @@ public class LaundryServicesFrame extends javax.swing.JFrame {
     for (int i = 0; i < totalRecords; i++) {
 
         if (records[i].transactionID
-                .equalsIgnoreCase(id)) {
+               .equalsIgnoreCase(id)) {
 
             LaundryOrder order = records[i];
         
