@@ -27,17 +27,13 @@ public class LaundryServicesFrame extends javax.swing.JFrame {
         this.status = "Pending";
     }
 }
-    LaundryOrder[] queue = new LaundryOrder[100];
-
-    int front = 0;
-    int rear = -1;
-    int count = 0;
-
-    
-    LaundryOrder[] records = new LaundryOrder[100];
-    int totalRecords = 0;
-
-    int transactionNumber = 1001;
+static LaundryOrder[] queue = new LaundryOrder[100];
+static int front = 0;
+static int rear = -1;
+static int count = 0;
+static LaundryOrder[] records = new LaundryOrder[100];
+static int totalRecords = 0;
+static int transactionNumber = 1001;
 
      void registerOrder(LaundryOrder order) {
 
@@ -162,6 +158,7 @@ public class LaundryServicesFrame extends javax.swing.JFrame {
      */
     public LaundryServicesFrame() {
         initComponents();
+        LaundryMethods.addExtraButtons(this);
             
     // Register Laundry
     button1.addActionListener(e -> {
